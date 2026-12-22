@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>木の子交通株式会社</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ef;font-family:Arial,"Hiragino Sans","Yu Gothic",sans-serif;color:#333}
+p{margin:0;font-size:14px;line-height:2}h1,h2,h3,figure{margin:0}h2{font-size:18px;line-height:1.5}.wrap{width:calc(100% - 20px);max-width:600px;margin:20px auto;background:#fff}
+.logo{padding:20px 20px 4px;text-align:center}.logo img{display:block;width:320px;height:auto;max-width:100%;margin:auto}.block{padding:36px 40px 34px}.company{padding-top:24px;padding-bottom:32px}.sep{border-top:1px solid #e8e4de}.center{text-align:center}
+.eyebrow{color:#b8945a;letter-spacing:4px;font-size:11px;font-weight:bold;line-height:1.5;margin:0 0 8px}.deck{margin:14px 0 20px}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:24px}.stat{margin:0;padding:14px 16px;background:#f7f4ed}.stat dt{letter-spacing:2px;color:#8d7045;font-size:10px;font-weight:bold}.stat dd{margin:6px 0 0;font-size:12px;line-height:1.6}.stat dd strong{font-size:24px;color:#53412a;line-height:1.2}.stat dd strong span{font-size:13px}
+.why{padding:22px 20px 18px;border:1px solid #e8e4de}.why h2{margin-bottom:13px}.point{display:grid;grid-template-columns:23px minmax(0,1fr);gap:7px;padding:10px 0}.point+.point{border-top:1px solid #e8e4de}.point h3{font-size:13px;line-height:1.6;margin-bottom:3px}.point p{font-size:13px;line-height:1.85}.num{font-size:12px;font-weight:bold;letter-spacing:1px;color:#967543;padding-top:2px}
+.vip{background-color:#bfdfeb;background-repeat:no-repeat;background-position:center 170px;background-size:max(760px,128%) auto;padding-bottom:62px}.vip-head{margin:0 0 24px}.vip-head .eyebrow{font:700 11px/1.5 Georgia,serif;letter-spacing:2.3px;color:#345e6d}.vip-head h2{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;color:#233c45;font-size:25px;font-weight:500}
+.vip-panel{padding:16px;background:#fff;border:1px solid #e1eaed}.vip-main{display:grid;grid-template-columns:minmax(0,39%) minmax(0,1fr);gap:15px;align-items:center}.vip-main img{display:block;width:100%;height:auto;margin:2px 0 0}.vip-main h3{color:#786039;font-size:13px;line-height:1.5;margin-bottom:5px}.vip-main p{line-height:1.85;font-size:13px}.vip-details{margin-top:9px;border-top:1px solid #e8e4de}.vip-details .point:last-child{padding-bottom:0}
+.staff{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px}.staff-card{min-width:0;text-align:center}.portrait{display:block;width:100%;aspect-ratio:3/4;height:auto;object-fit:contain;border:1px solid #555}.staff-card figcaption{padding:7px 2px 4px;font-size:11px;line-height:1.75;overflow-wrap:anywhere}.staff-card figcaption b,.staff-card figcaption span{display:block}.staff-card figcaption b{font-size:13px;margin-bottom:2px}
+.fleet{margin-top:23px}.fleet-card+.fleet-card{margin-top:21px}.fleet-photo{position:relative;width:100%;aspect-ratio:520/300;background:#f7f4ed;overflow:hidden}.fleet-photo img{position:absolute;height:auto;max-width:none;display:block}.fleet-card figcaption{text-align:center;padding:8px 4px 7px;line-height:1.65}.fleet-card figcaption b{display:block;font-size:12px;letter-spacing:1px}.fleet-card figcaption span{display:block;font-size:12px;color:#5f5a53}
+@media(max-width:520px){.block{padding-left:20px;padding-right:20px}.vip-head h2{font-size:23px}.vip-main{grid-template-columns:1fr;gap:10px}.vip-main img{width:100%}.staff{grid-template-columns:repeat(2,minmax(0,1fr))}.point{gap:5px}.stats{gap:7px}.stat{padding:12px}.why{padding:17px 13px}.eyebrow{letter-spacing:2.5px}}
+@media print{.wrap{width:100%;margin:0}figure,.point{break-inside:avoid}}
+</style><style id="hd-image-layout">
+.portrait-frame{position:relative;display:block}
+.portrait-frame .number-cover{position:absolute;display:block;pointer-events:none;left:var(--x);top:var(--y);width:var(--w);height:var(--h);background:var(--paper);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(180deg,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}
+.bus-gallery{display:grid;grid-template-columns:minmax(0,52fr) minmax(0,25fr) minmax(0,23fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:4px;width:100%;aspect-ratio:3.43;background:#fff}
+.bus-gallery img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:cover}
+.bus-gallery .bus-side{grid-column:1;grid-row:1/3;object-fit:cover;object-position:54% 50%}
+.bus-gallery .bus-cabin{grid-column:2;grid-row:1/3;object-position:68% 50%}
+.bus-gallery .bus-front{grid-column:3;grid-row:1;object-position:49% 74%}
+.bus-gallery .bus-luggage{grid-column:3;grid-row:2;object-position:42% 50%}
+@media(max-width:420px){.bus-gallery{gap:3px}}
+</style><style id="chauffeurs-three-columns">
+#chauffeurs{background:#e2ded5 url("https://kinoko-club-concierge.github.io/hire-ja/v4/img/01-e57f2a22.jpg") center top / min(100%,450px) auto repeat}
+#chauffeurs .staff{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 13px}
+#chauffeurs .staff-card{background:transparent;outline:1px solid #e8e4de}
+#chauffeurs .portrait{border:0}
+#chauffeurs .staff-card figcaption{padding:8px 10px;text-align:left;font-size:11px;line-height:1.65;color:#4a392c}
+#chauffeurs .staff-card figcaption span+span{margin-top:3px}
+@media(max-width:420px){#chauffeurs .staff{column-gap:8px;row-gap:13px}#chauffeurs .staff-card figcaption{font-size:10px;padding:6px 5px;line-height:1.6}}
+</style><style id="fleet-mini-layout">
+#fleet .fleet-mini-head,#fleet .fleet-mini-copy{grid-column:1/-1}
+#fleet .fleet-mini-head span{display:block;font-size:10.5px;letter-spacing:.28em;color:#765c3e;font-weight:700;margin-bottom:5px}
+#fleet .fleet-mini-head h3{font-size:14px;line-height:1.55;color:#3f3127}
+#fleet .fleet-mini-head h3:after{content:'';display:block;width:28px;height:2px;background:#b8945a;margin-top:9px}
+#fleet .fleet-mini-copy{padding-top:11px;border-top:1px dashed #d9c9a8;font-size:11.5px;line-height:1.8;color:#4a392c}
+#fleet .fleet-mini-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px 16px;align-items:start;background:#fffdf9;border:1px solid #c9b48f;padding:15px 14px 12px}
+#fleet .fleet-mini-grid .fleet-card{grid-column:span 2;min-width:0;margin:0}
+#fleet .fleet-mini-grid .fleet-card:last-of-type{grid-column:2/span 2}
+#fleet .fleet-mini-photo{aspect-ratio:1.8;display:grid;place-items:center;min-width:0}
+#fleet .fleet-mini-photo img{width:94%;height:100%;min-width:0;min-height:0;display:block;object-fit:contain;object-position:center bottom}
+#fleet .fleet-mini-grid .fleet-card:last-of-type .fleet-mini-photo img{width:90%}
+#fleet .fleet-mini-photo img[alt="ALPHARD"]{width:100%;transform:scale(1.07);transform-origin:center bottom}
+#fleet .fleet-mini-photo img[alt="GRANACE"]{width:100%;transform:scale(1.06);transform-origin:center bottom}
+#fleet .fleet-mini-grid .fleet-card:last-of-type img[alt="HIACE GRAND CABIN"]{width:100%;transform:scale(1.07);transform-origin:center bottom}
+#fleet .fleet-mini-grid figcaption{padding:7px 0 0}
+#fleet .fleet-mini-grid figcaption b{color:#3f3127;font-size:11px;letter-spacing:.45px;overflow-wrap:anywhere}
+#fleet .fleet-mini-grid figcaption span{font-size:11px}
+#fleet .fleet-mini-grid+.fleet-card{margin-top:21px}
+@media(max-width:420px){#fleet .fleet-mini-grid{gap:12px 9px;padding:10px 8px}#fleet .fleet-mini-grid figcaption{padding-top:5px}#fleet .fleet-mini-grid figcaption b{font-size:10px;letter-spacing:.12px}#fleet .fleet-mini-grid figcaption span{font-size:10px}}
+</style><style id="fleet-art-and-vip-copy">
+#vip #vip-title{font-size:21px;line-height:1.57}
+#vip #vip-title span{font:700 .6em/1.5 Arial,"Hiragino Sans",sans-serif;letter-spacing:.055em;color:#345e6d;display:inline-block}
+#vip .vip-services{list-style:disc;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 24px;margin:14px 0 0;padding:13px 0 0 1.25em;border-top:1px solid #dce8ec;font-size:12px;line-height:1.7;color:#28414a}
+#vip .vip-services li::marker{color:#6b8f9b}
+#vip .vip-closing{text-align:center;margin-top:14px;padding:9px 8px;background:#eef5f7;font-size:12px;color:#233c45;font-weight:700;line-height:1.65}
+@media(max-width:420px){#vip #vip-title{font-size:19px}#vip .vip-services{grid-template-columns:1fr}}
+</style><style id="meeting-and-signature-style">
+#meeting-close{background:#fcfbf8;color:#1f2622;padding-top:25px;padding-bottom:28px}
+#meeting-close .meeting-invite{padding:15px 18px;background:#f6f5f1;border-left:4px solid #c6a267;border-radius:0 8px 8px 0;font-size:14px;line-height:1.85}
+#meeting-close .meeting-invite strong{color:#17392a}
+#meeting-close .meeting-action{text-align:center;margin:24px 0 25px}
+#meeting-close .meeting-action a{display:inline-block;max-width:100%;padding:13px 22px;color:#15251d;text-decoration:none;background:#c6a267;border-radius:7px;box-shadow:0 5px 13px rgba(80,60,30,.13);font-size:14px;line-height:1.45;font-weight:700}
+#meeting-close .meeting-signature{font-size:13.5px;line-height:1.77;overflow-wrap:anywhere}
+#meeting-close .meeting-signature strong{color:#18281f}
+#meeting-close .meeting-signature a{color:#486a56;text-decoration:underline}
+#meeting-disclaimer{padding:18px 28px;background:#f0f2ef;border-top:1px solid #dde2dd;color:#4a534d;font-size:11px;line-height:1.66;overflow-wrap:anywhere}
+@media(max-width:420px){#meeting-close .meeting-invite{padding:12px 13px;font-size:13px}#meeting-close .meeting-action a{padding:12px 15px;font-size:13px}#meeting-disclaimer{padding:15px 20px}}
+</style><style id="meeting-visual-option">
+#meeting-close .meeting-invite{padding:18px 20px;background:#3d2c1f;border:0;border-radius:0;color:#f8f2eb}
+#meeting-close .meeting-invite::before{content:"";display:block;width:29px;height:2px;margin:0 0 10px;background:#c6a267}
+#meeting-close .meeting-invite strong{display:block;margin:0 0 7px;color:#f5dcad;font-size:15px;line-height:1.55}
+#meeting-close .meeting-invite strong+br{display:none}
+@media(max-width:420px){#meeting-close .meeting-invite{padding:14px 15px}#meeting-close .meeting-invite strong{font-size:14px}}
+</style><style id="opening-letter-style">
+#opening-letter{color:#333;padding-top:34px;padding-bottom:29px}
+#opening-letter p{font-size:14px;line-height:1.95}
+#opening-letter p+p{margin-top:12px}
+#opening-letter .letter-addressee{font-weight:700;margin-bottom:17px;color:#3d2c1f}
+@media(max-width:420px){#opening-letter{padding-top:25px;padding-bottom:24px}#opening-letter p{font-size:13px}}
+</style><style id="chauffeur-circular-preview">
+#chauffeurs .portrait-frame{width:91%;margin:5px auto 0;aspect-ratio:1;overflow:hidden;border-radius:50%}
+#chauffeurs .portrait-frame .portrait{width:100%;height:100%;aspect-ratio:1;object-fit:cover;object-position:center 12%;border-radius:50%}
+#chauffeurs .portrait-frame .number-cover{display:none}
+#chauffeurs .chauffeur-name{display:block;text-align:center;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;color:#3d2c1f;font-size:14px;line-height:1.45;letter-spacing:.05em;margin-bottom:5px}
+@media(max-width:420px){#chauffeurs .chauffeur-name{font-size:12px;margin-bottom:4px}}
+</style><style id="mobile-edition">
+@media only screen and (max-width:620px){
+#email-content{width:100%;max-width:440px;margin:0 auto}
+#email-content .block{padding-left:19px;padding-right:19px}
+#opening-letter p{font-size:14px;line-height:1.9}
+#chauffeurs .staff{grid-template-columns:repeat(4,minmax(0,1fr));gap:15px 11px}
+#chauffeurs .staff-card{grid-column:span 2}
+#chauffeurs .staff-card:last-child{grid-column:2/span 2}
+#chauffeurs .staff-card figcaption{padding:7px 8px 9px;font-size:11px;line-height:1.6}
+#chauffeurs .chauffeur-name{font-size:13px}
+#vip .vip-main{grid-template-columns:minmax(0,1fr);gap:11px}
+#vip .vip-services{grid-template-columns:1fr}
+#meeting-close .meeting-action a{min-height:44px}
+@media(max-width:350px){#email-content .block{padding-left:15px;padding-right:15px}#chauffeurs .staff{column-gap:8px}}
+}
+</style></head>
+<body><div style="max-width:600px;margin:10px auto 0;padding:0 10px;text-align:center;font-family:'Hiragino Sans','Yu Gothic',Arial,sans-serif;font-size:11px;line-height:1.6;color:#888888">画像が表示されない場合は、「画像を表示」をタップ（クリック）してください。または<a href="https://kinoko-club-concierge.github.io/hire-ja/v4/" style="color:#8b7446;text-decoration:underline">こちらからブラウザでご覧ください</a>。</div><main class="wrap" id="email-content">
+<div class="logo" id="company-logo" style="padding:0"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/02-ab9f7e68.jpg" alt="木の子交通株式会社｜移動という時間に、上質なゆとりを" width="600" style="width:100%;height:auto"></div>
+<section id="opening-letter" class="block" aria-label="ご挨拶">
+  <p class="letter-addressee">サンプル株式会社<br>ご担当者様</p>
+  <p>突然のご連絡失礼いたします。<br>木の子交通株式会社 ハイヤー国内事業部の岡村と申します。</p>
+  <p>このたび、貴社の旅行事業において、ハイヤー手配のパートナーとしてお役に立てればと思い、ご連絡いたしました。</p>
+  <p>弊社は羽田空港近隣に営業所を構え、訪日外国人のお客様を中心に、年間10,000件以上の送迎・貸切サービスを提供しております。</p>
+  <p>旅行会社様・DMC様のパートナーとして、空港送迎、都内送迎、観光貸切から箱根・富士山・日光などへの広域手配まで、幅広く対応しております。</p>
+  <p>また、英語対応ドライバーの手配、繁忙期の車両確保、直前のご依頼や行程変更にも柔軟に対応しております。</p>
+  <p>今後、貴社のハイヤー手配における新たな選択肢として、弊社をご検討いただけましたら幸いです。</p>
+</section>
+<section class="block sep" id="why" aria-labelledby="why-title">
+  <h2 id="why-title" class="center" style="margin:0 0 18px">KINOKO選ばれる理由</h2>
+  <div class="strengths-yellow" aria-label="強み 01〜03" style="padding:10px 18px;background:#f7f4ed;border:1px solid #ece6db">
+    <div class="point" style="border-top:0;"><span class="num" style="width:21px;height:19px;margin-top:1px;display:grid;place-items:center;background:#614a34;color:#fffaf1;border-radius:3px;font:600 10px/1 Arial,sans-serif;letter-spacing:0;padding:0">01</span><div><h3>迅速な手配・充実したサポート体制</h3><p>専任の手配チームによる迅速な見積回答。羽田空港近隣に営業所を構え、365日運行・24時間緊急電話対応。直前のご依頼や急な行程変更にも柔軟に対応。</p></div></div>
+    <div class="point" style="border-top:1px solid #e4dacb;"><span class="num" style="width:21px;height:19px;margin-top:1px;display:grid;place-items:center;background:#614a34;color:#fffaf1;border-radius:3px;font:600 10px/1 Arial,sans-serif;letter-spacing:0;padding:0">02</span><div><h3>ワンストップサービス</h3><p>セダンからマイクロバスまでの車両手配に加え、空港内でのVIPミート＆アシストサービスも一つの窓口で対応。</p></div></div>
+    <div class="point" style="border-top:1px solid #e4dacb;"><span class="num" style="width:21px;height:19px;margin-top:1px;display:grid;place-items:center;background:#614a34;color:#fffaf1;border-radius:3px;font:600 10px/1 Arial,sans-serif;letter-spacing:0;padding:0">03</span><div><h3>業界トップクラスの乗務員教育・多言語対応</h3><p>ホスピタリティ業界のレジェンドを乗務員教育アドバイザーに迎え、定期的な接遇研修を実施。英語・中国語・韓国語に対応する乗務員も在籍し、VIPのお客様にもふさわしいサービスを提供します。</p></div></div>
+  </div>
+  <div class="strengths-brown" aria-label="強み 04〜05" style="margin-top:18px;padding:16px 18px;background:#3d2c1f;text-align:center">
+    <div class="strength-dark-item"><p style="font-size:13px;line-height:1.85;color:#ffffff;font-weight:700">年間10,000件以上の訪日外国人向け送迎・貸切実績</p></div>
+    <div class="strength-dark-item" style="margin-top:11px;padding-top:12px;border-top:1px solid rgba(255,250,241,.24);"><p style="font-size:13px;line-height:1.85;color:#ffffff;font-weight:700">高速料金・消費税・回送料込みの明瞭な料金体系</p><p style="margin-top:4px;font-size:13px;line-height:1.85;color:#ffffff;font-weight:700">深夜・早朝の追加料金なし</p><p style="margin-top:4px;font-size:13px;line-height:1.85;color:#ffffff;font-weight:700">旅行会社様限定｜高額コミッション</p></div>
+  </div>
+</section>
+<section class="block sep" id="chauffeurs" aria-labelledby="staff-title">
+  <h2 id="staff-title" class="center" style="margin:0 0 18px">乗務員紹介｜OUR CHAUFFEURS</h2>
+  <div class="staff"><figure class="staff-card"><span class="portrait-frame" style="--x:5.6%;--y:4.9%;--w:13%;--h:6.45%;--paper:#fffffe"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/03-78210df2.jpg" alt="乗務員 藤野" class="portrait"><span class="number-cover" aria-hidden="true"></span></span>
+    <figcaption><strong class="chauffeur-name">藤野</strong><span>出身：埼玉県</span><span>Ⱄ対応言語：日本語・英語</span></figcaption></figure><figure class="staff-card"><span class="portrait-frame" style="--x:5.2%;--y:4.94%;--w:13.1%;--h:7.0%;--paper:#fefefe"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/04-09357873.jpg" alt="乗務員 谷本" class="portrait"><span class="number-cover" aria-hidden="true"></span></span>
+    <figcaption><strong class="chauffeur-name">谷本</strong><span>出身：東京都</span><span>Ⱄ対応言語：日本語・英語</span></figcaption></figure><figure class="staff-card"><span class="portrait-frame" style="--x:5.6%;--y:4.95%;--w:13.0%;--h:6.86%;--paper:#fbfbfb"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/05-92168ff5.jpg" alt="乗務員 増田" class="portrait"><span class="number-cover" aria-hidden="true"></span></span>
+    <figcaption><strong class="chauffeur-name">増田</strong><span>出身：佐賀県</span><span>Ⱄ対応言語：日本語</span></figcaption></figure><figure class="staff-card"><span class="portrait-frame" style="--x:5.6%;--y:4.98%;--w:13%;--h:6.7%;--paper:#fffefe"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/06-e8a837c8.jpg" alt="乗務員 楠田" class="portrait"><span class="number-cover" aria-hidden="true"></span></span>
+    <figcaption><strong class="chauffeur-name">楠田</strong><span>出身：佐賀県</span><span>Ⱄ対応言語：日本語・英語</span></figcaption></figure><figure class="staff-card"><span class="portrait-frame" style="--x:5.4%;--y:6.0%;--w:11.9%;--h:7.15%;--paper:#fefefe"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/07-e3f30c1d.jpg" alt="乗務員 ソジェホン" class="portrait"><span class="number-cover" aria-hidden="true"></span></span>
+    <figcaption><strong class="chauffeur-name">ソジェホン</strong><span>出身：韓国</span><span>Ⱄ対応言語：韓国語・英語</span></figcaption></figure>
+<figure class="staff-card"><span class="portrait-frame" style="--x:5.5%;--y:4.93%;--w:13%;--h:6.85%;--paper:#fafafa"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/08-68dc9595.jpg" alt="乗務員 練" class="portrait"><span class="number-cover" aria-hidden="true"></span></span>
+    <figcaption><strong class="chauffeur-name">練</strong><span>出身：中国</span><span>Ⱄ対応言語：日本語・英語・中国語</span></figcaption></figure>
+<figure class="staff-card"><span class="portrait-frame" style="--x:5.5%;--y:4.93%;--w:13%;--h:6.85%;--paper:#fffefe"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/09-d077e764.jpg" alt="乗務員 高野" class="portrait"><span class="number-cover" aria-hidden="true"></span></span>
+    <figcaption><strong class="chauffeur-name">高野</strong><span>出身：東京都</span><span>Ⱄ対応言語：日本語</span></figcaption></figure>
+<figure class="staff-card"><span class="portrait-frame" style="--x:5.5%;--y:4.93%;--w:13%;--h:6.85%;--paper:#fefefe"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/10-88e5f04e.jpg" alt="乗務員 児玉" class="portrait"><span class="number-cover" aria-hidden="true"></span></span>
+    <figcaption><strong class="chauffeur-name">児玉</strong><span>出身：長野県</span><span>Ⱄ対応言語：日本語・英語</span></figcaption></figure>
+<figure class="staff-card"><span class="portrait-frame" style="--x:5.5%;--y:4.75%;--w:13%;--h:6.95%;--paper:#fdfdfd"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/11-e0219384.jpg" alt="乗務員 苗" class="portrait"><span class="number-cover" aria-hidden="true"></span></span>
+    <figcaption><strong class="chauffeur-name">苗</strong><span>出身：中国</span><span>Ⱄ対応言語：日本語・英語・中国語</span></figcaption></figure></div>
+</section>
+<section class="block sep" id="fleet" aria-labelledby="fleet-title">
+  <h2 class="center" id="fleet-title">車両紹介｜OUR FLEET</h2>
+  <div class="fleet"><div class="fleet-mini-grid">
+<header class="fleet-mini-head"><span>KINOKO TRANSPORT</span><h3>ご旅程に合わせた<br>車両手配を。</h3></header>
+<figure class="fleet-card"><div class="fleet-mini-photo"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/12-3e91bcb6.png" alt="MERCEDES-BENZ S-CLASS"></div>
+      <figcaption><b>MERCEDES-BENZ S-CLASS</b><span>ショーファー仕様セダン</span></figcaption></figure>
+<figure class="fleet-card"><div class="fleet-mini-photo"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/13-bc1fba17.png" alt="MERCEDES-BENZ V-CLASS"></div>
+      <figcaption><b>MERCEDES-BENZ V-CLASS</b><span>プレミアムミニバン</span></figcaption></figure>
+<figure class="fleet-card"><div class="fleet-mini-photo"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/14-2df1aecd.png" alt="ALPHARD"></div>
+      <figcaption><b>ALPHARD</b><span>空港送迎・観光貸切の主力</span></figcaption></figure>
+<figure class="fleet-card"><div class="fleet-mini-photo"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/15-e0297fa9.png" alt="GRANACE"></div>
+      <figcaption><b>GRANACE</b><span>ゆとりの大型ミニバン</span></figcaption></figure>
+<figure class="fleet-card"><div class="fleet-mini-photo"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/16-68c29085.png" alt="HIACE GRAND CABIN"></div>
+      <figcaption><b>HIACE GRAND CABIN</b><span>グループと大型荷物に</span></figcaption></figure>
+<p class="fleet-mini-copy">空港送迎・都内送迎・時間制チャーター・VIP対応など、<br>1台からお気軽にご相談ください。</p>
+</div>
+<figure class="fleet-card"><div class="bus-gallery"><img class="bus-side" src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/17-64f4e870.jpg" alt="マイクロバスの側面"><img class="bus-cabin" src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/18-a29e34da.jpg" alt="マイクロバスの車内"><img class="bus-front" src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/19-3c59a01c.jpg" alt="マイクロバスの斜め前方"><img class="bus-luggage" src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/20-75ff0e9d.jpg" alt="マイクロバスの荷物室"></div>
+      <figcaption><b>MICROBUS</b><span>従来のマイクロバスのイメージを変えたい。<br>私たちは、車両・空間・清潔感・接客・予約対応、そのすべてを見直し、<br>ハイヤー品質のサービスを取り入れた、新しいマイクロバスのかたちを目指しています。</span></figcaption></figure></div>
+</section>
+<section class="block vip" id="vip" aria-labelledby="vip-title" style="background-image:url('https://kinoko-club-concierge.github.io/hire-ja/v4/img/21-c7cbee0b.jpg')">
+  <header class="vip-head"><h2 id="vip-title">羽田空港 VIPミート＆アシスト<span>｜AIRPORT VIP MEET &amp; ASSIST</span></h2></header>
+  <div class="vip-panel">
+    <div class="vip-main"><img src="https://kinoko-club-concierge.github.io/hire-ja/v4/img/22-5ddcd04a.png" alt="羽田空港のターミナル"><p>羽田空港の降機口にて専任スタッフがお出迎え。入国審査・手荷物受取・税関のご案内からハイヤーへのご乗車まで、シームレスにサポートします。</p></div>
+    <ul class="vip-services"><li>英語対応</li><li>車椅子・ベビーカーのサポート</li><li>フライト遅延時も柔軟に対応</li><li>ハイヤーとの一括手配が可能</li></ul>
+    <p class="vip-closing">空港でのお出迎えから目的地まで、ワンストップで。</p>
+  </div>
+</section>
+<div id="meeting-tail">
+  <section id="meeting-close" class="block sep" aria-labelledby="meeting-invite-title">
+    <p class="meeting-invite"><strong id="meeting-invite-title">つきましては、一度ご挨拶のお時間をいただけませんでしょうか。</strong><br>15〜20分ほど、御社のお客様に合わせた使い方（空港でのお出迎え、繁忙日の複数台、英語対応など）をご相談させてください。ご都合のよい日時をご返信いただければ、御社へお伺いいたします。オンラインでも結構です。</p>
+    <div class="meeting-action"><a href="mailto:kinokogroup7697@gmail.com?subject=%E3%81%94%E6%8C%A8%E6%8B%B6%E3%83%BB%E3%83%8F%E3%82%A4%E3%83%A4%E3%83%BC%E6%89%8B%E9%85%8D%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87%EF%BC%88%E9%9D%A2%E8%AB%87%E3%81%AE%E6%97%A5%E7%A8%8B%EF%BC%89&body=%E6%9C%A8%E3%81%AE%E5%AD%90%E4%BA%A4%E9%80%9A%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%0D%0A%E5%B2%A1%E6%9D%91%E6%A7%98%0D%0A%0D%0A%E3%81%94%E6%A1%88%E5%86%85%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%0D%0A%E4%B8%8B%E8%A8%98%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%AB%E3%81%A6%E3%81%94%E7%9B%B8%E8%AB%87%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%9F%E3%81%8F%E3%80%81%E3%81%94%E9%80%A3%E7%B5%A1%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%0D%0A%0D%0A%E3%80%90%E3%81%8A%E5%AE%A2%E6%A7%98%E6%83%85%E5%A0%B1%E3%80%91%0D%0A%E3%83%BB%E4%BC%9A%E7%A4%BE%E5%90%8D%EF%BC%9A%0D%0A%E3%83%BB%E3%81%94%E6%8B%85%E5%BD%93%E8%80%85%E5%90%8D%EF%BC%9A%0D%0A%E3%83%BB%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%EF%BC%9A%0D%0A%0D%0A%E3%80%90%E3%81%94%E7%9B%B8%E8%AB%87%E5%86%85%E5%AE%B9%E3%80%91%0D%0A%E3%83%BB%E3%81%94%E5%B8%8C%E6%9C%9B%EF%BC%9A%E3%81%8A%E6%89%93%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%EF%BC%8F%E3%81%8A%E8%A6%8B%E7%A9%8D%E3%82%8A%EF%BC%8F%E5%8F%96%E5%BC%95%E5%85%88%E7%99%BB%E9%8C%B2%EF%BC%8F%E8%B3%87%E6%96%99%E8%AB%8B%E6%B1%82%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%0D%0A%E3%83%BB%E3%81%94%E7%9B%B8%E8%AB%87%E3%81%AE%E8%A9%B3%E7%B4%B0%EF%BC%9A%0D%0A%0D%0A%E3%80%90%E3%81%8A%E6%89%93%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%E3%82%92%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E5%A0%B4%E5%90%88%E3%80%91%0D%0A%E3%83%BB%E5%80%99%E8%A3%9C%E6%97%A5%E6%99%82%EF%BC%882%E3%80%9C3%E5%80%99%E8%A3%9C%EF%BC%89%EF%BC%9A%0D%0A%E3%83%BB%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E5%BD%A2%E5%BC%8F%EF%BC%9A%E8%A8%AA%E5%95%8F%EF%BC%8F%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%0D%0A%0D%0A%E3%80%90%E3%81%8A%E8%A6%8B%E7%A9%8D%E3%82%8A%E3%82%92%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E5%A0%B4%E5%90%88%E3%80%91%0D%0A%E3%83%BB%E3%81%94%E5%88%A9%E7%94%A8%E6%97%A5%EF%BC%9A%0D%0A%E3%83%BB%E3%81%94%E5%88%A9%E7%94%A8%E6%99%82%E9%96%93%EF%BC%9A%0D%0A%E3%83%BB%E3%81%94%E5%88%A9%E7%94%A8%E5%8C%BA%E9%96%93%E3%83%BB%E8%A1%8C%E7%A8%8B%EF%BC%9A%0D%0A%E3%83%BB%E3%81%94%E5%88%A9%E7%94%A8%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E3%83%BB%E3%81%8A%E8%8D%B7%E7%89%A9%E3%81%AE%E5%80%8B%E6%95%B0%E3%83%BB%E3%82%B5%E3%82%A4%E3%82%BA%EF%BC%9A%0D%0A%E3%83%BB%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E8%BB%8A%E7%A8%AE%EF%BC%9A%0D%0A%E3%83%BB%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%94%E8%A6%81%E6%9C%9B%EF%BC%9A%0D%0A%0D%0A%E3%81%A9%E3%81%86%E3%81%9E%E3%82%88%E3%82%8D%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98%E3%81%84%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E3%80%82">メールで面談の日程を相談する</a></div>
+    <p class="meeting-signature"><strong>木の子交通株式会社</strong><br>ハイヤー国内事業部／セールスマネージャー<br>岡村　悠真（Yuma Okamura）<br><br>〒144-0043 東京都大田区羽田5丁目3-1 スカイプラザレジデンス1F<br>TEL：03-6868-8565（緊急：090-9813-2130）<br>Email：<a href="mailto:yuma.okamura@kinoko-group.co.jp">yuma.okamura@kinoko-group.co.jp</a><br><a href="https://kinoko-transport.com">https://kinoko-transport.com</a></p>
+  </section>
+  <footer id="meeting-disclaimer">本メールは、公開されている事業者向け連絡先宛てに、法人向けサービスのご案内として個別にお送りしております。今後のご案内が不要な場合は、お手数ですが「案内不要」とご返信ください。以後の送信を停止いたします。<br>送信者：木の子交通株式会社　〒144-0043 東京都大田区羽田5丁目3-1 スカイプラザレジデンス1F</footer>
+</div>
+</main></body></html>
